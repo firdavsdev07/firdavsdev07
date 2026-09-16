@@ -51,15 +51,6 @@ I am an **AI Engineer & Fullstack Developer** based in Tashkent, Uzbekistan. I b
 - Payment and Telegram Bot integrations
 - Automated deployment pipelines
 
-## GitHub Activity
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=firdavsdev07&show_icons=true&hide_border=true&theme=transparent)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=firdavsdev07&layout=compact&hide_border=true&theme=transparent)
-
-</div>
-
 ---
 
 <div align="center">
